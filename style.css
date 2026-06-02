@@ -1,0 +1,11 @@
+
+body{
+background:linear-gradient(135deg,#4f46e5,#06b6d4);
+min-height:100vh;
+transition:.3s;
+}
+.dark{
+background:#111827 !important;
+color:white;
+}
+.card{border-radius:20px;}
